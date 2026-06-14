@@ -15,10 +15,15 @@ while True:
                 print("¡ERROR! Por favor, ingrese un número válido del 1 al 5.")
     if opcion == "1":
         while True:
-            nuevo_estudiante = input("\nIngrese el nombre del estudiante: ").strip().title()
+            nuevo_estudiante = input("\nIngrese el nombre del estudiante:\n>").strip().title()
             if len(nuevo_estudiante) >= 3 and not (" ") in nuevo_estudiante:
                 break
             else:
                 print ("¡ERROR! Por favor ingrese un nombre válido y sin espacios.")
         lista_estudiantes.append(nuevo_estudiante)
-             
+    elif opcion == "2":
+        buscar = input("\nIngrese el nombre del estudiante a buscar:\n>").strip().title()
+        if buscar in lista_estudiantes:
+            print(f"¡Sí! El estudiante '{buscar}' se encuentra en el sistema.")
+        else:
+            print(f"El estudiante '{buscar}' NO está registrado.")
