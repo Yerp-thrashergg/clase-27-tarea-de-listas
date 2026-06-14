@@ -34,3 +34,11 @@ while True:
             print(f"¡Estudiante '{eliminar}' eliminado correctamente!")
         else:
             print(f"No se pudo eliminar: '{eliminar}' no existe en la lista.")
+    elif opcion == "4":
+        print("\n--- LISTA ACTUAL DE ESTUDIANTES ---")
+        if len(lista_estudiantes) == 0:
+            print("La lista está vacía actualmente.")
+        else:
+            for indice, estudiante in enumerate(lista_estudiantes):
+                print(f"{indice + 1}. {estudiante}")
+        print("-----------------------------------")
