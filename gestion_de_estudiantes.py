@@ -13,4 +13,12 @@ while True:
                 break
             else:
                 print("¡ERROR! Por favor, ingrese un número válido del 1 al 5.")
-    
+    if opcion == "1":
+        while True:
+            nuevo_estudiante = input("\nIngrese el nombre del estudiante: ").strip().title()
+            if len(nuevo_estudiante) >= 3 and not (" ") in nuevo_estudiante:
+                break
+            else:
+                print ("¡ERROR! Por favor ingrese un nombre válido y sin espacios.")
+        lista_estudiantes.append(nuevo_estudiante)
+             
