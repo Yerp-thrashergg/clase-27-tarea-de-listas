@@ -42,3 +42,8 @@ while True:
             for indice, estudiante in enumerate(lista_estudiantes):
                 print(f"{indice + 1}. {estudiante}")
         print("-----------------------------------")
+    elif opcion == "5":
+        print("\n¡Gracias por usar el sistema de gestión! Saliendo...")
+        break
+    else:
+        print("Opción inválida. Por favor, elija un número del 1 al 5.")
