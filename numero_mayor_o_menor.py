@@ -21,10 +21,16 @@ print(lista_de_numeros)
 menor = lista_de_numeros[0]
 mayor =  lista_de_numeros[0]
 for n in lista_de_numeros:
-    if numero > mayor:
-        mayor = numero
-    elif numero < menor:
-        menor = numero
-
-print (mayor)
-print (menor)
+    if n > mayor:
+        mayor = n
+    elif n < menor:
+        menor = n
+cantidad_elementos = len(lista_de_numeros)
+print("\n" + "="*30)
+print("        RESULTADOS        ")
+print("="*30)
+print(f"Lista completa:        {lista_de_numeros}")
+print(f"Cantidad de elementos: {cantidad_elementos}")
+print(f"Número MAYOR encontrado: {mayor}")
+print(f"Número MENOR encontrado: {menor}")
+print("="*30)
