@@ -27,3 +27,10 @@ while True:
             print(f"¡Sí! El estudiante '{buscar}' se encuentra en el sistema.")
         else:
             print(f"El estudiante '{buscar}' NO está registrado.")
+    elif opcion == "3":
+        eliminar = input("\nIngrese el nombre del estudiante a eliminar: ").strip().title()
+        if eliminar in lista_estudiantes:
+            lista_estudiantes.remove(eliminar)
+            print(f"¡Estudiante '{eliminar}' eliminado correctamente!")
+        else:
+            print(f"No se pudo eliminar: '{eliminar}' no existe en la lista.")
